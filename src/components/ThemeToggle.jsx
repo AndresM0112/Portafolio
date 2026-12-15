@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import '../../styles/ThemeToggle.css'
 
 function getInitialTheme() {
   const saved = localStorage.getItem('theme')
@@ -22,6 +23,7 @@ function ThemeToggle() {
 
   return (
     <button
+      className='theme-toggle'
       onClick={toggleTheme}
       aria-label={theme === 'dark' ? 'Activar modo claro' : 'Activar modo oscuro'}
     >
