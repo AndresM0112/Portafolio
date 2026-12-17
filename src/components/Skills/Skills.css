@@ -1,0 +1,51 @@
+/* ===== Grilla de tarjetas ===== */
+.skills__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+/* ===== Cada tarjeta ===== */
+.skills__card {
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  background-color: var(--surface);
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.skills__card:hover {
+  border-color: var(--accent);
+  transform: translateY(-4px); /* sube un poco al pasar el mouse */
+}
+
+/* ===== Nombre del grupo ===== */
+.skills__card-title {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+  color: var(--accent);
+}
+
+/* ===== Contenedor de las etiquetas ===== */
+.skills__list {
+  list-style: none; 
+  display: flex;    
+  flex-wrap: wrap;  
+  gap: 0.5rem;
+}
+
+/* ===== Cada tecnología (píldora) ===== */
+.skills__tag {
+  padding: 0.3rem 0.8rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;   
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  background-color: var(--bg);
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.skills__tag:hover {
+  border-color: var(--accent);
+  color: var(--text);
+}

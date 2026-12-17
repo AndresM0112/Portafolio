@@ -1,6 +1,6 @@
 import { profile } from "../../data/profile";
 import photo from "../../assets/foto-perfil.jpg";
-import '../../../styles/Hero.css'
+import './Hero.css'
 
 function Hero() {
   return (
