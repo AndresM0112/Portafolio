@@ -1,0 +1,53 @@
+.contact {
+  text-align: center;
+}
+
+/* La rayita del título también centrada */
+.contact .section__title::after {
+  margin-inline: auto;
+}
+
+.contact__text {
+  max-width: 36rem;
+  margin: 0 auto 2.5rem;
+  color: var(--text-muted);
+  font-size: 1.1rem;
+}
+
+.contact__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  gap: 1rem;
+  max-width: 960px;
+  margin: 0 auto 2.5rem;
+}
+
+.contact__card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  padding: 1.25rem;
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  background-color: var(--surface);
+  color: var(--text);
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.contact__card:hover {
+  border-color: var(--accent);
+  transform: translateY(-4px);
+}
+
+.contact__label {
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.contact__value {
+  font-weight: 500;
+  overflow-wrap: anywhere; /* el correo largo puede partirse en celular */
+}

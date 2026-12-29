@@ -24,3 +24,29 @@ headline: 'Del código',
   ],
 }
 
+export const contactLinks = [
+  {
+    label: 'Correo',
+    value: profile.email,
+    href: `mailto:${profile.email}`,
+    external: false,
+  },
+  {
+    label: 'WhatsApp',
+    value: '+57 313 469 2836',
+    href: profile.whatsappUrl,
+    external: true,
+  },
+  {
+    label: 'LinkedIn',
+    value: 'jose-andres-murillo-manco',
+    href: profile.linkedin,
+    external: true,
+  },
+  {
+    label: 'GitHub',
+    value: 'AndresM0112',
+    href: profile.github,
+    external: true,
+  },
+]

@@ -1,0 +1,43 @@
+.education__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 1.5rem;
+}
+
+.education__card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--accent);
+  border-radius: 1rem;
+  background-color: var(--bg);
+  transition: transform 0.2s;
+}
+
+.education__card:hover {
+  transform: translateY(-4px);
+}
+
+.education__period {
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.education__title {
+  font-size: 1.05rem;
+}
+
+.education__place {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.education__subtitle {
+  margin: 3rem 0 1.5rem;
+  font-size: 1.25rem;
+}
