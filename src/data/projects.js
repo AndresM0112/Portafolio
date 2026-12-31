@@ -27,7 +27,7 @@ export const projects = [
     ],
     tags: ['React', 'Vite', 'CSS3', 'Cloudflare Pages'],
     image: portafolio,
-    liveUrl: null,
+    liveUrl: 'https://andresmurillo.pages.dev/',
     repoUrl: 'https://github.com/AndresM0112/portafolio',
   },
 ]
