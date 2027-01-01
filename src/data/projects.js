@@ -1,5 +1,6 @@
 import amarella from "../assets/amarella.png";
 import portafolio from "../assets/portafolio.png";
+import motohours from "../assets/Motohours.png";
 
 export const projects = [
   {
@@ -30,4 +31,18 @@ export const projects = [
     liveUrl: 'https://andresmurillo.pages.dev/',
     repoUrl: 'https://github.com/AndresM0112/portafolio',
   },
+  {
+  title: 'MotorHours',
+  description:
+    'Aplicación web para talleres de motocross. Registra pilotos, motos y horas de uso, y da seguimiento a cada servicio de alistamiento o reparación.',
+  highlights: [
+    'Perfiles y permisos por usuario, validados en el servidor y no solo en la interfaz',
+    'API REST en Node.js y Express con MySQL, transacciones y sesión con JWT',
+    'Dashboard de servicios por estado y permisos actualizados en tiempo real con Socket.IO',
+  ],
+  tags: ['React', 'Node.js', 'Express', 'MySQL', 'JWT', 'Socket.IO', 'PrimeReact'],
+  image: motohours,
+  liveUrl: 'https://andresm0112.github.io/MotorsHours/', 
+  repoUrl: 'https://github.com/AndresM0112/MotorsHours', 
+},
 ]
